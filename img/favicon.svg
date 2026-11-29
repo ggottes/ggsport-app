@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- the app icon's mark: a lime disc with five ink lobes, one of them larger -->
+  <circle cx="32" cy="32" r="32" fill="#C7FA4F"/>
+  <g fill="#0A0B09">
+    <circle cx="43" cy="19" r="8.5"/>
+    <circle cx="18" cy="24" r="10.5"/>
+    <circle cx="46" cy="36" r="9"/>
+    <circle cx="21" cy="45" r="8.5"/>
+    <circle cx="36" cy="48" r="8"/>
+    <circle cx="32" cy="32" r="9.5"/>
+  </g>
+</svg>
